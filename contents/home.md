@@ -2,6 +2,4 @@
 
 电子邮件：3534844659@qq.com
 
-GitHub：https://github.com/yangyang74
-
 研究兴趣：AI Agent 开发、大模型应用、大数据处理

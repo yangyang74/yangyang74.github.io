@@ -1,20 +1,7 @@
-[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
+我目前是郑州科技学院大数据专业的在读本科生，预计2027年毕业。我的研究方向是 AI Agent 开发，喜欢把大模型能力做成真正能用的应用。
 
-I'm currently pursuing a Master's degree in XX at the Department of XX, XX University, XX.
+电子邮件：3534844659@qq.com
 
-#### Email  
-<code>XX@XX.XX</code>  
-<code>XX@XX.XX</code>
+GitHub：https://github.com/yangyang74
 
-#### Education  
-**XX University**, Master of XX (XX – XX)  
-• GPA: XX/XX  
-
-**XX University**, Exchange student <br>  
-• As a XX, represented my college as an outstanding student for a XX exchange program.  
-
-**XX University**, Honours Bachelor of XX (XX – XX)  
-• GPA: XX/XX (top XX%)  
-
-#### Research Interests  
-XX, XX, XX, XX.
+研究兴趣：AI Agent 开发、大模型应用、大数据处理
